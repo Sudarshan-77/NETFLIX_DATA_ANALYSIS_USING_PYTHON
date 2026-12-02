@@ -4,9 +4,9 @@
 
 Analyzed the Netflix dataset sourced from Kaggle using Python, Pandas, Matplotlib, and Seaborn. Explored content trends, genres, countries, ratings, runtimes, and title growth through data cleaning, analysis, and visualization.
 
-ChatGPT and Claude helped generate practice questions, while I independently performed the analysis and interpreted the results.
+CChatGPT helped generate helps to generate the blueprint or structure of the questions, while I independently performed the analysis and interpreted the results.
 
-**Author:** Darshan
+**Author:** Sudarshan
 
 ## 📁 Project Structure
 
